@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    background: #f3f4f6;
+}
+
+.calculator {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    width: 320px;
+}
+
+.display {
+    width: 100%;
+    height: 56px;
+    font-size: 28px;
+    text-align: right;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    margin-bottom: 12px;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.btn {
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    padding: 14px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.btn.op {
+    background: #fef3c7;
+}
+
+.btn.equals {
+    grid-row: 4 / 6;
+    grid-column: 4 / 5;
+    background: #60a5fa;
+    color: #fff;
+    height: 100%;
+}
+
+.btn.zero {
+    grid-column: 1 / 3;
+}
+
+.btn.clear {
+    background: #fee2e2;
+}
